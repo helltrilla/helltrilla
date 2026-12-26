@@ -63,6 +63,14 @@
           <img src="https://img.shields.io/badge/Xiaomi%20%2F%20LY-%E2%86%97-FF6900?style=for-the-badge&logo=xiaomi&logoColor=white" alt="Xiaomi / Little Yard" />
         </a>
       </p>
+      <p align="center">
+        <a href="https://playablesradar.com/game/monster-truck-freestyle">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="https://playablesradar.com/badge/plays-dark/monster-truck-freestyle.svg" />
+            <img src="https://playablesradar.com/badge/plays/monster-truck-freestyle.svg" alt="Monster Truck Freestyle on YouTube Playables — Playables Radar" width="200" height="48" />
+          </picture>
+        </a>
+      </p>
       <p align="center"><b>Топы в рейтинге Playgama (24.12.2026)</b></p>
       <p align="center">
         <a href="https://playgama.com/category/monster-truck"><img src="https://img.shields.io/badge/%231-Monster%20Truck-D4A017?style=flat-square" alt="#1 Monster Truck" /></a>
